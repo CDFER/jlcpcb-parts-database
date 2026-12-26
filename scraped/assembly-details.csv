@@ -413,7 +413,7 @@ lcsc,Assembly Type,Assembly Type Batch,Assembly Process,Min Order Qty,Attrition 
 24497,smtWeld,smtWeld,SMT,15,8,0.0,base
 25076,smtWeld,smtWeld,SMT,20,15,0.0,base
 25077,smtWeld,smtWeld,SMT,20,15,0.0,base
-25079,smtWeld,smtWeld,SMT,20,10,0.0,base
+25079,smtWeld,smtWeld,SMT,20,15,0.0,base
 25082,smtWeld,smtWeld,SMT,20,10,0.0,expand
 25086,smtWeld,smtWeld,SMT,20,10,0.0,expand
 25087,smtWeld,smtWeld,SMT,20,10,0.0,base
@@ -439,7 +439,7 @@ lcsc,Assembly Type,Assembly Type Batch,Assembly Process,Min Order Qty,Attrition 
 25510,smtWeld,smtWeld,SMT,1,2,0.0,expand
 25725,smtWeld,smtWeld,SMT,20,10,0.0,expand
 25741,smtWeld,smtWeld,SMT,20,12,0.0,base
-25744,smtWeld,smtWeld,SMT,20,10,0.0,base
+25744,smtWeld,smtWeld,SMT,20,15,0.0,base
 25750,smtWeld,smtWeld,SMT,20,10,0.0,expand
 25752,smtWeld,smtWeld,SMT,20,15,0.0,base
 25755,smtWeld,smtWeld,SMT,20,10,0.0,expand
@@ -949,7 +949,7 @@ lcsc,Assembly Type,Assembly Type Batch,Assembly Process,Min Order Qty,Attrition 
 7420324,smtWeld,smtWeld,SMT,10,4,0.0,expand
 7420325,smtWeld,smtWeld,SMT,20,10,0.0,expand
 7420326,smtWeld,smtWeld,SMT,20,8,0.0,expand
-7420327,smtWeld,smtWeld,SMT,20,10,0.0,expand
+7420327,smtWeld,smtWeld,SMT,20,12,0.0,expand
 7420328,smtWeld,smtWeld,SMT,20,10,0.0,expand
 7420329,smtWeld,smtWeld,SMT,20,12,0.0,expand
 7420330,smtWeld,smtWeld,SMT,20,12,0.0,expand
@@ -3165,7 +3165,7 @@ lcsc,Assembly Type,Assembly Type Batch,Assembly Process,Min Order Qty,Attrition 
 2904900,manualWeld,manualWeld,THT,5,5,0.0,expand
 2904902,manualWeld,manualWeld,THT,5,0,0.0,expand
 2905607,manualWeld,manualWeld,THT,5,5,0.0,expand
-2905610,manualWeld,manualWeld,THT,5,0,0.0,expand
+2905610,smtWeld,smtWeld,SMT,2,0,0.0,expand
 2906779,manualWeld,manualWeld,THT,5,0,0.0,expand
 2908308,manualWeld,manualWeld,THT,5,5,0.0,expand
 2913033,manualWeld,manualWeld,THT,1,0,0.0,expand
